@@ -1,0 +1,1 @@
+"""Procedural 3D renderer, effects and dedicated scenes."""

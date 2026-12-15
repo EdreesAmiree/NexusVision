@@ -1,0 +1,1 @@
+Optional offline MediaPipe model location. Do not commit hand_landmarker.task. The application downloads the official model to the per-user data directory by default, or accepts a custom path in settings.json.

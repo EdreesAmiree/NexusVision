@@ -1,0 +1,13 @@
+# Recommended runtime: CPython 3.11 x64 on Windows 11.
+# MediaPipe Hands runs on CPU for broad compatibility; the OpenGL scene view
+# uses the available graphics driver. CUDA 13 is not required for tracking.
+numpy>=1.26.4,<2.0
+opencv-contrib-python>=4.10,<4.12
+mediapipe>=0.10.35,<0.11
+PySide6>=6.7,<7
+PyOpenGL>=3.1.7,<4
+Pillow>=10.0
+psutil>=5.9
+
+# Test/development dependency
+pytest>=8.0
